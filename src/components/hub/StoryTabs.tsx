@@ -11,6 +11,8 @@ const TABS = [
   { href: "/story/shot-list", label: "Shot List" },
 ];
 
+const VISUAL_SHOT_LIST_URL = "https://youtu.be/Udss6VILJwY";
+
 export default function StoryTabs() {
   const pathname = usePathname();
 
@@ -37,6 +39,15 @@ export default function StoryTabs() {
           </Link>
         );
       })}
+
+      <a
+        href={VISUAL_SHOT_LIST_URL}
+        target="_blank"
+        rel="noopener noreferrer"
+        className="flex h-14 w-full items-center justify-center rounded-xl border border-parchment bg-gold px-4 py-4 text-center font-display text-lg transition-colors sm:h-20 sm:w-[260px] sm:shrink-0 sm:px-6 sm:py-8 sm:text-2xl"
+      >
+        <span className="text-ink">Watch the Visual Shot List</span>
+      </a>
     </nav>
   );
 }
